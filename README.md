@@ -1,0 +1,2 @@
+# Z_251108_AndiAfiani_Pratikum06_revisi
+Membuat project pratikum06
